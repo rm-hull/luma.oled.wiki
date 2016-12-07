@@ -5,17 +5,42 @@ The SSD1306 library was `originally` designed to work only on:
 * Raspberry Pi
 * Debian Linux
 
-As the library has evolved, a number of people have helped to make it work on a variety of different devices. Please refer to the below list to see the documented working cases, and add your own:
+As the library has evolved, a number of people have helped to make it work on
+a variety of different devices. Please refer to the below list to see the
+documented working cases, and add your own.
+
+I2C
+---
+
+I2C devices should be tested with an I2C baudrate of 400KHz
+by altering ``/boot/config.txt`` to include::
+
+  dtparam=i2c_arm=on,i2c_baudrate=400000
+
+Unbranded I2C
+^^^^^^^^^^^^^
+
++------------+---------+-------------------+-------------------------+------------------------+-------+------------------------------------------------------------+
+| Date       | Working | Tested by         | Tested on               | Linux / Python version | FPS   | Command                                                    |
++============+=========+===================+=========================+========================+=======+============================================================+
+| 2016-12-06 | YES     | @rm-hull          | OrangePi Zero,          | Armbian Jessie /       | 51.74 | perfloop.py -d ssd1306 -i i2c --i2c-port=0                 |
+|            |         |                   | 4-core 1.2GHz 256Mb     | Python 2               |       |                                                            |
++------------+---------+-------------------+-------------------------+------------------------+-------+------------------------------------------------------------+
 
 
-+------------+---------+--------------------+-------------------+-------------------------+------------------------+-------+------------------------------------------------------------+
-| Date       | Working | OLED Brand         | Github Id         | SoC model / spec        | Linux / Python version | FPS   | Command                                                    |
-+============+=========+====================+===================+=========================+========================+=======+============================================================+
-| 2016-12-06 | YES     | Unbranded          | @rm-hull          | OrangePi Zero,          | Armbian Jessie /       | 51.74 | python examples/perfloop.py -d ssd1306 -i i2c --i2c-port=0 |
-|            |         |                    |                   | 4-core 1.2GHz 256Mb     | Python 2.              |       |                                                            |
-+------------+---------+--------------------+-------------------+-------------------------+------------------------+-------+------------------------------------------------------------+
+SPI
+---
 
+0.96" SPI OLED
+^^^^^^^^^^^^^^
 
+- Color: blue
+- Dimensions: 128 X 64
+- Ebay: http://www.ebay.com/itm/201688735605
 
-
-
++------------+---------+-------------------+-------------------------+------------------------+-------+------------------------------------------------------------+
+| Date       | Working | Tested by         | Tested on               | Linux / Python version | FPS   | Command                                                    |
++============+=========+===================+=========================+========================+=======+============================================================+
+| 2016-12-07 | YES     | @thijstriemstra   | Raspberry Pi 3B         | Raspbian Jessie /      | 68.23 | perfloop.py -d ssd1306 -i spi                              |
+|            |         |                   |                         | Python 3.4.2           |       |                                                            |
++------------+---------+-------------------+-------------------------+------------------------+-------+------------------------------------------------------------+
