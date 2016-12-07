@@ -22,6 +22,7 @@ Unbranded I2C
 
 - Dimensions: 128 X 64
 - Datasheet: http://ssd1306.readthedocs.io/en/latest/_downloads/SSD1306.pdf
+- Ebay: http://www.ebay.co.uk/itm/191279261331
 
 +------------+---------+-------------------+-------------------------+------------------------+-------+--------------------------------------------+
 | Date       | Working | Tested by         | Tested on               | Linux / Python version | FPS   | Command                                    |
