@@ -1,4 +1,4 @@
-The SSD1306 library was `originally` designed to work only on:
+This library was `originally` designed to work only on:
 
 * 128x64 OLED displays driven by the SSD1306 chipset 
 * I2C interface
