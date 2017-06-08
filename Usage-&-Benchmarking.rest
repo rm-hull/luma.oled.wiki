@@ -39,7 +39,7 @@ by altering ``/boot/config.txt`` to include::
 | 2016-12-07 | YES     | @thijstriemstra   | Raspberry Pi 3B         | Raspbian Jessie /      | 57.62 | perfloop.py -d ssd1306 -i i2c              |
 |            |         |                   |                         | Python 3.4.2           |       |                                            |
 +------------+---------+-------------------+-------------------------+------------------------+-------+--------------------------------------------+
-| 06.08.2017 | YES     | @BiTinerary       | NanoPi Neo Air          | Armbian Jessie  /      | 19.58 | perfloop.py -d ssd1306 -i i2c --i2c-port=0 |
+| 06.08.2017 | YES     | @BiTinerary       | NanoPi Neo Air          | Armbian Jessie  /      | 21.58 | perfloop.py -d ssd1306 -i i2c --i2c-port=0 |
 |            |         |                   |                         | Python 2.7             |       |                                            |
 +------------+---------+-------------------+-------------------------+------------------------+-------+--------------------------------------------+
 
