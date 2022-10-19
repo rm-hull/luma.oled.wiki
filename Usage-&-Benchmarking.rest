@@ -143,6 +143,7 @@ SPI
 - Dimensions: 128 X 64
 - Color: yellow on black
 - Source: https://aliexpress.com/item/1556192743.html
+- Notes: Valid contrast value range: 0...127. 128 = 0, 129 = 1, ... (int8 overflow)
 
 +------------+-----------------------+-------------------+-------------------------+------------------------+-------+--------------------------------------------+
 | Date       | Working               | Tested by         | Tested on               | Linux / Python version | FPS   | Command                                    |
